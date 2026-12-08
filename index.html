@@ -218,6 +218,19 @@ if(key==='proportions')return '<svg class="question-visual" width="340" height="
 if(key==='similarity'||(key==='mixed'&&i%3===2))return '<svg class="question-visual" width="340" height="130" viewBox="0 0 340 130" role="img" aria-label="Two similar triangles with corresponding sides highlighted"><polygon points="22,105 72,20 122,105" fill="#dbeafe" stroke="'+color+'" stroke-width="2.5"/><polygon points="190,105 225,45 260,105" fill="#fce7f3" stroke="#be3478" stroke-width="2.5"/><path d="M72 20 L225 45" stroke="#94a3b8" stroke-dasharray="4 4"/><text x="72" y="122" text-anchor="middle" font-size="11" fill="#334155">Small triangle</text><text x="225" y="122" text-anchor="middle" font-size="11" fill="#334155">Large triangle</text><text x="143" y="68" text-anchor="middle" font-size="12" fill="#334155">same shape</text></svg>';
 return '<svg class="question-visual" width="340" height="112" viewBox="0 0 340 112" role="img" aria-label="Geometry proportion diagram with a missing value"><text x="12" y="20" font-size="12" fill="#334155">Set up matching parts</text><path d="M25 87 L88 25 L151 87 Z" fill="#dbeafe" stroke="'+color+'" stroke-width="2.5"/><path d="M189 87 L220 56 L251 87 Z" fill="#fce7f3" stroke="#be3478" stroke-width="2.5"/><text x="88" y="104" text-anchor="middle" font-size="11" fill="#334155">Corresponding sides</text><text x="270" y="63" font-size="12" fill="#334155">x = ?</text></svg>';
 }
+const questionVisualBase=questionVisual;
+function questionVisual(key,i,q){
+  const svg=questionVisualBase(key,i,q);
+  if(q&&q.visual)return svg;
+  const nums=(q&&q.q?q.q.match(/\\d+(?:\\.\\d+)?(?:°)?/g):[])||[];
+  if(!nums.length)return svg;
+  const match=svg.match(/viewBox="0 0 (\\d+) (\\d+)"/);
+  if(!match)return svg;
+  const w=+match[1],h=+match[2];
+  const shown=nums.slice(0,5).join('   •   ');
+  const label='<g class="diagram-given-values"><rect x="6" y="'+(h-25)+'" width="'+(w-12)+'" height="20" rx="4" fill="#ffffff" fill-opacity=".94" stroke="#cbd5e1"/><text x="'+(w/2)+'" y="'+(h-11)+'" text-anchor="middle" font-size="11" font-weight="700" fill="#111827">Given: '+shown+'</text></g>';
+  return svg.replace('</svg>',label+'</svg>');
+}
 function buildQuiz(id,key){const root=document.getElementById(id),qs=sets[key];let answers={};let submitted=false;
 function render(){let done=Object.keys(answers).length;root.innerHTML='<div class="progress"><span style="width:'+done/qs.length*100+'%"></span></div>'+qs.map((q,i)=>'<article class="question"><p>'+(i+1)+'. '+q.q+'</p>'+questionVisual(key,i,q)+'<div class="choices">'+q.a.map((a,j)=>'<button class="choice '+(answers[i]===j?'selected':'')+(submitted&&j===q.c?' correct':'')+(submitted&&answers[i]===j&&j!==q.c?' wrong':'')+'" data-i="'+i+'" data-j="'+j+'" '+(submitted?'disabled':'')+'>'+String.fromCharCode(65+j)+'. '+a+'</button>').join('')+'</div>'+(submitted?'<div class="feedback '+(answers[i]===q.c?'good':'bad')+'"><b>'+(answers[i]===q.c?'Correct!':'Not quite. Correct answer: '+String.fromCharCode(65+q.c)+'. '+q.a[q.c])+'</b><br>'+q.e+'</div>':'')+'</article>').join('')+'<div class="quiz-actions">'+(submitted?'<span class="score">Score: '+qs.filter((q,i)=>answers[i]===q.c).length+'/'+qs.length+'</span><button class="btn primary" id="retry">Try Again</button>':'<button class="btn primary" id="submit" '+(done!==qs.length?'disabled':'')+'>Check Answers ('+done+'/'+qs.length+')</button><button class="btn secondary" id="clear">Clear</button>')+'</div>';
 root.querySelectorAll('.choice').forEach(b=>b.addEventListener('click',()=>{answers[+b.dataset.i]=+b.dataset.j;render()}));
