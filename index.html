@@ -7,7 +7,7 @@
 <style>
 :root{--bg:#f4f6fb;--panel:#fff;--ink:#182235;--muted:#64748b;--accent:#3659d9;--accent2:#e9edff;--line:#e1e6f0;--good:#16794b;--bad:#b42318;--shadow:0 10px 30px rgba(27,39,70,.07)}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
-header{background:linear-gradient(125deg,#172554,#3659d9);color:white;padding:34px 20px 28px}header .wrap,main{max-width:1080px;margin:auto}header p{color:#dce5ff;margin:8px 0 0}.home-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:22px}.home-option{border:1px solid var(--line);border-radius:16px;padding:24px;background:white;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:flex-start}.home-option .icon{font-size:2rem;margin-bottom:8px}.home-option p{color:var(--muted);flex:1}.home-option button{margin-top:12px}.back-home{margin-bottom:16px}h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:0}h2{margin:0 0 12px;font-size:1.55rem}h3{margin:18px 0 7px}main{padding:24px 18px 60px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 20px}.tabs button,.btn{border:0;border-radius:10px;padding:10px 15px;font-weight:700;cursor:pointer;background:var(--accent2);color:#263b91}.tabs button.active,.btn.primary{background:var(--accent);color:white}.btn.secondary{background:#eef1f7;color:#29354b}.panel{display:none;background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:22px;margin-bottom:18px;box-shadow:var(--shadow)}.panel.active{display:block}.topic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:13px}.topic-card{border:1px solid var(--line);border-radius:13px;padding:15px;background:#fff}.formula{background:#f0f3ff;border-left:4px solid var(--accent);padding:12px 15px;border-radius:8px;margin:12px 0;font-size:1.08rem}.example{background:#f8fafc;border:1px solid var(--line);padding:14px;border-radius:12px;margin:12px 0}.step{margin:5px 0}.math{font-family:Georgia,serif;font-size:1.13rem;letter-spacing:.2px}.muted{color:var(--muted)}.callout{padding:12px 14px;border-radius:10px;background:#fff8e7;border:1px solid #f5df9d;margin:12px 0}.quiz-head{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}.progress{height:8px;background:#e9edf5;border-radius:20px;overflow:hidden;margin:12px 0 20px}.progress span{display:block;height:100%;background:var(--accent);width:0;transition:width .2s}.question{border:1px solid var(--line);padding:16px;border-radius:13px;margin:14px 0}.question p{font-weight:700;margin:0 0 12px}.choices{display:grid;gap:8px}.choice{display:block;text-align:left;border:1px solid var(--line);background:white;padding:10px 12px;border-radius:9px;cursor:pointer;color:var(--ink)}.choice:hover{border-color:var(--accent)}.choice.selected{border-color:var(--accent);background:#f0f3ff}.choice.correct{border-color:var(--good);background:#ecfdf3}.choice.wrong{border-color:var(--bad);background:#fff1f0}.feedback{margin-top:10px;padding:10px;border-radius:8px;background:#f3f5f9}.feedback.good{color:var(--good);background:#ecfdf3}.feedback.bad{color:var(--bad);background:#fff1f0}.quiz-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}.score{font-size:1.35rem;font-weight:800}.checklist li{margin:7px 0}footer{text-align:center;color:var(--muted);padding:20px}@media(max-width:600px){.panel{padding:16px}header{padding:28px 18px}}
+header{background:linear-gradient(125deg,#172554,#3659d9);color:white;padding:34px 20px 28px}header .wrap,main{max-width:1080px;margin:auto}header p{color:#dce5ff;margin:8px 0 0}.home-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:22px}.home-option{border:1px solid var(--line);border-radius:16px;padding:24px;background:white;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:flex-start}.home-option .icon{font-size:2rem;margin-bottom:8px}.home-option p{color:var(--muted);flex:1}.home-option button{margin-top:12px}.back-home{margin-bottom:16px}h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:0}h2{margin:0 0 12px;font-size:1.55rem}h3{margin:18px 0 7px}main{padding:24px 18px 60px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 20px}.tabs button,.btn{border:0;border-radius:10px;padding:10px 15px;font-weight:700;cursor:pointer;background:var(--accent2);color:#263b91}.tabs button.active,.btn.primary{background:var(--accent);color:white}.btn.secondary{background:#eef1f7;color:#29354b}.panel{display:none;background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:22px;margin-bottom:18px;box-shadow:var(--shadow)}.panel.active{display:block}.topic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:13px}.topic-card{border:1px solid var(--line);border-radius:13px;padding:15px;background:#fff}.visual-card svg{display:block;width:100%;height:auto;max-height:190px;background:#f8fafc;border:1px solid var(--line);border-radius:10px;margin:10px 0}.visual-card p{margin-bottom:2px}.formula{background:#f0f3ff;border-left:4px solid var(--accent);padding:12px 15px;border-radius:8px;margin:12px 0;font-size:1.08rem}.example{background:#f8fafc;border:1px solid var(--line);padding:14px;border-radius:12px;margin:12px 0}.step{margin:5px 0}.math{font-family:Georgia,serif;font-size:1.13rem;letter-spacing:.2px}.muted{color:var(--muted)}.callout{padding:12px 14px;border-radius:10px;background:#fff8e7;border:1px solid #f5df9d;margin:12px 0}.quiz-head{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}.progress{height:8px;background:#e9edf5;border-radius:20px;overflow:hidden;margin:12px 0 20px}.progress span{display:block;height:100%;background:var(--accent);width:0;transition:width .2s}.question{border:1px solid var(--line);padding:16px;border-radius:13px;margin:14px 0}.question p{font-weight:700;margin:0 0 12px}.choices{display:grid;gap:8px}.choice{display:block;text-align:left;border:1px solid var(--line);background:white;padding:10px 12px;border-radius:9px;cursor:pointer;color:var(--ink)}.choice:hover{border-color:var(--accent)}.choice.selected{border-color:var(--accent);background:#f0f3ff}.choice.correct{border-color:var(--good);background:#ecfdf3}.choice.wrong{border-color:var(--bad);background:#fff1f0}.feedback{margin-top:10px;padding:10px;border-radius:8px;background:#f3f5f9}.feedback.good{color:var(--good);background:#ecfdf3}.feedback.bad{color:var(--bad);background:#fff1f0}.quiz-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}.score{font-size:1.35rem;font-weight:800}.checklist li{margin:7px 0}footer{text-align:center;color:var(--muted);padding:20px}@media(max-width:600px){.panel{padding:16px}header{padding:28px 18px}}
 </style>
 </head>
 <body>
@@ -38,6 +38,68 @@ header{background:linear-gradient(125deg,#172554,#3659d9);color:white;padding:34
 <article class="topic-card"><h3>AA — Angle-Angle</h3><p>If two pairs of corresponding angles are congruent, the triangles are similar. The third angles must also match.</p></article>
 <article class="topic-card"><h3>SSS — Side-Side-Side</h3><p>If all three pairs of corresponding sides are proportional, the triangles are similar.</p></article>
 <article class="topic-card"><h3>SAS — Side-Angle-Side</h3><p>If two pairs of corresponding sides are proportional and the included angles are congruent, the triangles are similar.</p></article>
+</div>
+
+<h3>Visual Guide: Recognizing Similar Triangles</h3>
+<p>Use these diagrams to connect the similarity rules to what you see in a triangle. Matching colors and labels show corresponding parts.</p>
+<div class="topic-grid">
+<article class="topic-card visual-card">
+<h3>AA Similarity — matching angles</h3>
+<svg viewBox="0 0 320 175" role="img" aria-label="Two differently sized triangles with two matching angles marked">
+<polygon points="22,145 82,30 142,145" fill="#dbeafe" stroke="#2454b8" stroke-width="2.5"/>
+<polygon points="190,145 230,68 270,145" fill="#fce7f3" stroke="#be3478" stroke-width="2.5"/>
+<path d="M72 126 Q82 130 91 126 M82 42 Q91 45 95 53 M222 130 Q230 133 238 130 M230 76 Q238 79 241 86" fill="none" stroke="#e19a20" stroke-width="3"/>
+<text x="77" y="163" font-size="11" fill="currentColor">A</text><text x="77" y="22" font-size="11" fill="currentColor">B</text><text x="145" y="160" font-size="11" fill="currentColor">C</text>
+<text x="226" y="163" font-size="11" fill="currentColor">D</text><text x="229" y="60" font-size="11" fill="currentColor">E</text><text x="274" y="160" font-size="11" fill="currentColor">F</text>
+<text x="150" y="82" font-size="11" fill="#b77913">matching</text><text x="150" y="96" font-size="11" fill="#b77913">angles</text>
+</svg>
+<p>When two pairs of corresponding angles match, the triangles are similar by <b>AA</b>. The third pair must match too.</p>
+</article>
+<article class="topic-card visual-card">
+<h3>SSS Similarity — proportional sides</h3>
+<svg viewBox="0 0 320 175" role="img" aria-label="Two triangles with side lengths 3 4 5 and 6 8 10">
+<polygon points="25,145 25,65 105,145" fill="#dcfce7" stroke="#16804c" stroke-width="2.5"/>
+<polygon points="160,145 160,25 280,145" fill="#fef3c7" stroke="#b77913" stroke-width="2.5"/>
+<text x="10" y="105" font-size="12" fill="currentColor">3</text><text x="62" y="160" font-size="12" fill="currentColor">4</text><text x="70" y="98" font-size="12" fill="currentColor">5</text>
+<text x="144" y="87" font-size="12" fill="currentColor">6</text><text x="213" y="160" font-size="12" fill="currentColor">8</text><text x="222" y="78" font-size="12" fill="currentColor">10</text>
+<text x="124" y="16" font-size="11" fill="#16804c">×2</text>
+</svg>
+<p>All three side pairs have the same ratio: 3/6 = 4/8 = 5/10. Therefore, the triangles are similar by <b>SSS</b>.</p>
+</article>
+<article class="topic-card visual-card">
+<h3>SAS Similarity — included angle</h3>
+<svg viewBox="0 0 320 175" role="img" aria-label="Two triangles showing two proportional sides with the included angle marked">
+<polygon points="25,140 25,45 130,140" fill="#ede9fe" stroke="#6941c6" stroke-width="2.5"/>
+<polygon points="185,140 185,75 260,140" fill="#cffafe" stroke="#087e8b" stroke-width="2.5"/>
+<path d="M25 120 L43 120 L43 140 M185 123 L199 123 L199 140" fill="none" stroke="#e19a20" stroke-width="2.5"/>
+<text x="5" y="90" font-size="11" fill="currentColor">6</text><text x="72" y="158" font-size="11" fill="currentColor">8</text><text x="190" y="108" font-size="11" fill="currentColor">3</text><text x="220" y="158" font-size="11" fill="currentColor">4</text>
+<text x="36" y="133" font-size="10" fill="#b77913">∠</text><text x="193" y="135" font-size="10" fill="#b77913">∠</text>
+</svg>
+<p>The two side pairs are proportional (6/3 = 8/4 = 2), and the <b>included angles</b> match. That proves SAS similarity.</p>
+</article>
+<article class="topic-card visual-card">
+<h3>Scale Factor — matching sides</h3>
+<svg viewBox="0 0 320 175" role="img" aria-label="A small triangle with side 4 and a larger corresponding side 8">
+<polygon points="24,140 24,78 96,140" fill="#dbeafe" stroke="#2454b8" stroke-width="2.5"/>
+<polygon points="155,140 155,20 295,140" fill="#fce7f3" stroke="#be3478" stroke-width="2.5"/>
+<text x="5" y="110" font-size="12" fill="currentColor">4</text><text x="130" y="85" font-size="12" fill="currentColor">8</text>
+<path d="M108 100 L142 100 M135 94 L142 100 L135 106" fill="none" stroke="#3659d9" stroke-width="2"/>
+<text x="111" y="88" font-size="11" fill="#3659d9">×2</text>
+<text x="48" y="160" font-size="11" fill="currentColor">small</text><text x="210" y="160" font-size="11" fill="currentColor">large</text>
+</svg>
+<p>Scale factor = corresponding new side ÷ original side. Here, 8 ÷ 4 = <b>2</b>. Multiply every small-triangle side by 2 to get its matching large side.</p>
+</article>
+<article class="topic-card visual-card">
+<h3>Triangle Proportionality Theorem</h3>
+<svg viewBox="0 0 320 190" role="img" aria-label="A triangle with a line parallel to its base dividing the two sides proportionally">
+<polygon points="160,18 38,166 282,166" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/>
+<line x1="105" y1="84" x2="215" y2="84" stroke="#3659d9" stroke-width="3"/>
+<text x="154" y="12" font-size="12" fill="currentColor">A</text><text x="23" y="180" font-size="12" fill="currentColor">B</text><text x="287" y="180" font-size="12" fill="currentColor">C</text>
+<text x="87" y="70" font-size="12" fill="#3659d9">D</text><text x="221" y="70" font-size="12" fill="#3659d9">E</text>
+<text x="76" y="116" font-size="11" fill="currentColor">AD</text><text x="68" y="145" font-size="11" fill="currentColor">DB</text><text x="222" y="116" font-size="11" fill="currentColor">AE</text><text x="232" y="145" font-size="11" fill="currentColor">EC</text>
+</svg>
+<p>When DE is parallel to BC, it divides the other two sides proportionally: <b>AD/DB = AE/EC</b>.</p>
+</article>
 </div>
 <div class="callout"><b>Watch out:</b> SSA is not a general triangle similarity shortcut. For SAS, the equal angle must be the angle between the two proportional sides.</div>
 <h3>Finding a missing side in similar triangles</h3>
