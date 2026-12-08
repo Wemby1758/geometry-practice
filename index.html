@@ -200,7 +200,7 @@ mixed:[
 {q:"If a triangle is reduced with a scale factor of 2/3, a side originally 18 cm becomes…",a:["9 cm","10 cm","12 cm","15 cm"],c:2,e:"18 × 2/3 = 12 cm."}
 ]};
 
-function questionVisual(key,i,q){
+function renderBaseQuestionVisual(key,i,q){
 const colors=['#3659d9','#16804c','#be3478'];
 const color=colors[i%colors.length];
 const diagrams={
@@ -219,7 +219,7 @@ if(key==='proportions')return '<svg class="question-visual" width="340" height="
 if(key==='similarity'||(key==='mixed'&&i%3===2))return '<svg class="question-visual" width="340" height="130" viewBox="0 0 340 130" role="img" aria-label="Two similar triangles with corresponding sides highlighted"><polygon points="22,105 72,20 122,105" fill="#dbeafe" stroke="'+color+'" stroke-width="2.5"/><polygon points="190,105 225,45 260,105" fill="#fce7f3" stroke="#be3478" stroke-width="2.5"/><path d="M72 20 L225 45" stroke="#94a3b8" stroke-dasharray="4 4"/><text x="72" y="122" text-anchor="middle" font-size="11" fill="#334155">Small triangle</text><text x="225" y="122" text-anchor="middle" font-size="11" fill="#334155">Large triangle</text><text x="143" y="68" text-anchor="middle" font-size="12" fill="#334155">same shape</text></svg>';
 return '<svg class="question-visual" width="340" height="112" viewBox="0 0 340 112" role="img" aria-label="Geometry proportion diagram with a missing value"><text x="12" y="20" font-size="12" fill="#334155">Set up matching parts</text><path d="M25 87 L88 25 L151 87 Z" fill="#dbeafe" stroke="'+color+'" stroke-width="2.5"/><path d="M189 87 L220 56 L251 87 Z" fill="#fce7f3" stroke="#be3478" stroke-width="2.5"/><text x="88" y="104" text-anchor="middle" font-size="11" fill="#334155">Corresponding sides</text><text x="270" y="63" font-size="12" fill="#334155">x = ?</text></svg>';
 }
-const questionVisualBase=questionVisual;
+const questionVisualBase=renderBaseQuestionVisual;
 function questionVisual(key,i,q){
   const svg=questionVisualBase(key,i,q);
   if(q&&q.visual)return svg;
