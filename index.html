@@ -223,9 +223,9 @@ const questionVisualBase=questionVisual;
 function questionVisual(key,i,q){
   const svg=questionVisualBase(key,i,q);
   if(q&&q.visual)return svg;
-  const nums=(q&&q.q?q.q.match(/\d+(?:\.\\d+)?(?:°)?/g):[])||[];
+  const nums=(q&&q.q?q.q.match(/\d+(?:\.\d+)?(?:°)?/g):[])||[];
   if(!nums.length)return svg;
-  const match=svg.match(/viewBox="0 0 (\\d+) (\\d+)"/);
+  const match=svg.match(/viewBox="0 0 (\d+) (\d+)"/);
   if(!match)return svg;
   const w=+match[1],h=+match[2];
   const shown=nums.slice(0,5).join('   •   ');
