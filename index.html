@@ -55,39 +55,77 @@ header{background:linear-gradient(125deg,#172554,#3659d9);color:white;padding:34
 const sets={
 ratios:[
 {q:"Simplify the ratio 18:24.",a:["3:4","2:3","4:5","6:7"],c:0,e:"Divide both terms by 6: 18:24 = 3:4."},
-{q:"Simplify 20/35.",a:["2/5","4/7","5/7","7/4"],c:1,e:"The greatest common factor is 5. Divide numerator and denominator by 5."},
-{q:"A group has 15 red tiles and 10 blue tiles. What is the ratio of red to blue in simplest form?",a:["2:3","3:2","5:2","3:5"],c:1,e:"15:10 simplifies by dividing both terms by 5, giving 3:2."},
-{q:"Which ratio is equivalent to 4:7?",a:["8:12","12:21","16:21","7:4"],c:1,e:"Multiply both terms by 3: 4:7 = 12:21."},
-{q:"A recipe uses 3 cups of flour for every 2 cups of sugar. How many cups of flour are needed for 6 cups of sugar?",a:["6","8","9","12"],c:2,e:"The sugar amount is multiplied by 3, so multiply flour by 3: 3 × 3 = 9."}
+{q:"Simplify 20/35.",a:["2/5","4/7","5/7","7/4"],c:1,e:"Divide numerator and denominator by 5."},
+{q:"A group has 15 red tiles and 10 blue tiles. What is red to blue in simplest form?",a:["2:3","3:2","5:2","3:5"],c:1,e:"15:10 simplifies to 3:2."},
+{q:"Which ratio is equivalent to 4:7?",a:["8:12","12:21","16:21","7:4"],c:1,e:"Multiply both terms by 3."},
+{q:"A recipe uses 3 cups of flour for every 2 cups of sugar. How much flour for 6 cups of sugar?",a:["6 cups","8 cups","9 cups","12 cups"],c:2,e:"The sugar amount is tripled, so triple the flour: 3 × 3 = 9."},
+{q:"A car travels 150 miles using 5 gallons of gas. What is the unit rate in miles per gallon?",a:["25","30","35","45"],c:1,e:"150 ÷ 5 = 30 miles per gallon."},
+{q:"A class has 12 boys and 18 girls. What is the ratio of girls to the whole class?",a:["2:3","3:5","3:2","2:5"],c:1,e:"There are 30 students total. 18:30 simplifies to 3:5."},
+{q:"Which ratio is NOT equivalent to 2:5?",a:["4:10","6:15","8:20","10:20"],c:3,e:"10:20 simplifies to 1:2, not 2:5."},
+{q:"A map uses 1 inch to represent 8 miles. How many miles do 3 inches represent?",a:["11 miles","16 miles","24 miles","32 miles"],c:2,e:"3 × 8 = 24 miles."},
+{q:"There are 7 wins and 3 losses. What is the ratio of wins to losses?",a:["3:7","7:10","7:3","10:7"],c:2,e:"Wins to losses is 7:3."},
+{q:"Simplify 42:56.",a:["2:3","3:4","4:5","6:7"],c:1,e:"Divide both terms by 14 to get 3:4."},
+{q:"A bag has 4 green, 5 yellow, and 3 purple marbles. What is the ratio of yellow marbles to all marbles?",a:["5:12","5:7","7:12","3:12"],c:0,e:"There are 12 marbles total, so yellow to total is 5:12."}
 ],
 proportions:[
-{q:"Solve: 3/5 = x/20.",a:["10","12","15","16"],c:1,e:"Cross multiply: 3 × 20 = 5x, so 60 = 5x and x = 12."},
+{q:"Solve: 3/5 = x/20.",a:["10","12","15","16"],c:1,e:"3 × 20 = 5x, so 60 = 5x and x = 12."},
 {q:"Solve: 4/7 = 12/x.",a:["18","20","21","24"],c:2,e:"Cross multiply: 4x = 84, so x = 21."},
-{q:"Solve: x/9 = 6/18.",a:["2","3","4","6"],c:1,e:"6/18 simplifies to 1/3. So x/9 = 1/3 and x = 3."},
-{q:"Solve: 8/10 = 16/x.",a:["18","20","22","24"],c:1,e:"Cross multiply: 8x = 160, so x = 20."},
-{q:"Solve: 5/8 = 15/x.",a:["20","22","24","26"],c:2,e:"Cross multiply: 5x = 120, so x = 24."},
-{q:"Solve: x/12 = 5/6.",a:["8","9","10","11"],c:2,e:"Cross multiply: 6x = 60, so x = 10."}
+{q:"Solve: x/9 = 6/18.",a:["2","3","4","6"],c:1,e:"6/18 = 1/3, so x/9 = 1/3 and x = 3."},
+{q:"Solve: 8/10 = 16/x.",a:["18","20","22","24"],c:1,e:"8x = 160, so x = 20."},
+{q:"Solve: 5/8 = 15/x.",a:["20","22","24","26"],c:2,e:"5x = 120, so x = 24."},
+{q:"Solve: x/12 = 5/6.",a:["8","9","10","11"],c:2,e:"6x = 60, so x = 10."},
+{q:"Solve: 7/9 = x/27.",a:["18","21","24","27"],c:1,e:"7 × 27 = 9x, so x = 21."},
+{q:"Solve: 2/3 = 14/x.",a:["18","21","24","28"],c:1,e:"2x = 42, so x = 21."},
+{q:"Solve: 6/x = 3/8.",a:["12","14","16","18"],c:2,e:"3x = 48, so x = 16."},
+{q:"If 5 notebooks cost $12.50, how much do 8 notebooks cost at the same rate?",a:["$18.00","$19.50","$20.00","$22.50"],c:2,e:"Each notebook costs $12.50 ÷ 5 = $2.50. Then 8 × $2.50 = $20."},
+{q:"A scale drawing uses 2 cm for 5 m. What actual distance is represented by 8 cm?",a:["10 m","15 m","20 m","25 m"],c:2,e:"8 cm is 4 times 2 cm, so 5 m × 4 = 20 m."},
+{q:"A runner travels 12 miles in 2 hours. At the same rate, how far in 5 hours?",a:["24 miles","30 miles","36 miles","40 miles"],c:1,e:"12 ÷ 2 = 6 miles per hour; 6 × 5 = 30 miles."},
+{q:"Which equation is a correct proportion for 3/4 and 9/12?",a:["3/9 = 4/12","3/4 = 9/12","3/12 = 4/9","3/4 = 12/9"],c:1,e:"Both ratios equal 0.75, so 3/4 = 9/12."},
+{q:"If 4/9 = 20/x, what is x?",a:["36","40","45","50"],c:2,e:"4x = 180, so x = 45."}
 ],
 similarity:[
 {q:"Two triangles have two pairs of congruent corresponding angles. Which rule proves they are similar?",a:["SSS","SAS","AA","SSA"],c:2,e:"AA similarity requires two pairs of corresponding angles to be congruent."},
 {q:"Which is NOT a valid general triangle similarity test?",a:["AA","SSS","SAS","SSA"],c:3,e:"SSA does not guarantee similarity."},
 {q:"A small triangle side is 4 and its corresponding large triangle side is 12. What is the scale factor from small to large?",a:["2","3","4","8"],c:1,e:"12 ÷ 4 = 3."},
-{q:"A small triangle side is 7. The scale factor to the larger triangle is 2. What is the corresponding large side?",a:["9","12","14","16"],c:2,e:"Multiply the original side by the scale factor: 7 × 2 = 14."},
-{q:"Two triangles are similar. One has angles 50° and 60°. What is the third angle in either triangle?",a:["60°","70°","80°","90°"],c:1,e:"Triangle angles add to 180°. 180 − 50 − 60 = 70°."},
+{q:"A small triangle side is 7. The scale factor to the larger triangle is 2. What is the corresponding large side?",a:["9","12","14","16"],c:2,e:"7 × 2 = 14."},
+{q:"A triangle has angles 50° and 60°. What is its third angle?",a:["60°","70°","80°","90°"],c:1,e:"180° − 50° − 60° = 70°."},
 {q:"A line parallel to one side of a triangle intersects the other two sides. What does it do?",a:["Divides them proportionally","Makes all sides equal","Creates right angles","Makes the triangles congruent"],c:0,e:"The Triangle Proportionality Theorem says the two sides are divided proportionally."},
-{q:"Two corresponding sides are 6 and 15. What is the scale factor from the smaller triangle to the larger?",a:["2","2.5","3","3.5"],c:1,e:"15 ÷ 6 = 2.5."},
-{q:"For SAS similarity, where must the congruent angle be?",a:["Anywhere in the triangle","Opposite the longest side","Between the two proportional sides","It does not matter"],c:2,e:"The angle must be the included angle between the two pairs of proportional sides."}
+{q:"Two corresponding sides are 6 and 15. What is the scale factor from smaller to larger?",a:["2","2.5","3","3.5"],c:1,e:"15 ÷ 6 = 2.5."},
+{q:"For SAS similarity, where must the congruent angle be?",a:["Anywhere in the triangle","Opposite the longest side","Between the two proportional sides","It does not matter"],c:2,e:"The angle must be included between the proportional sides."},
+{q:"Triangle ABC is similar to triangle DEF. Which sides correspond?",a:["AB and EF","BC and DE","AC and DF","AB and DF"],c:2,e:"The order ABC ~ DEF matches A↔D, B↔E, and C↔F. Thus AC corresponds to DF."},
+{q:"Two similar triangles have a scale factor of 3 from small to large. A small perimeter is 14 cm. What is the large perimeter?",a:["17 cm","28 cm","42 cm","56 cm"],c:2,e:"Perimeters of similar figures scale by the same factor: 14 × 3 = 42 cm."},
+{q:"A small triangle has sides 3, 4, and 5. A similar triangle has shortest side 9. What is its longest side?",a:["10","12","15","18"],c:2,e:"The scale factor is 9 ÷ 3 = 3. The longest side is 5 × 3 = 15."},
+{q:"If two triangles are similar, their corresponding angles are…",a:["Supplementary","Congruent","Always acute","Always right"],c:1,e:"Corresponding angles in similar triangles have equal measures."},
+{q:"Triangle PQR ~ triangle XYZ. Which angle corresponds to angle Q?",a:["Angle X","Angle Y","Angle Z","Cannot be determined"],c:1,e:"The order gives P↔X, Q↔Y, R↔Z."},
+{q:"A triangle is enlarged by a scale factor of 0.5. What happens to each side length?",a:["It doubles","It is cut in half","It triples","It stays the same"],c:1,e:"Multiply each original side length by 0.5."},
+{q:"Two triangles have side lengths 4, 6, 8 and 6, 9, 12. Are they similar by SSS?",a:["Yes, all side ratios are 2/3","No, only one side matches","No, their perimeters differ","Cannot tell from side lengths"],c:0,e:"4/6 = 6/9 = 8/12 = 2/3, so SSS similarity applies."},
+{q:"A small triangle has a side of 8 corresponding to 20 in a large triangle. A second large side is 15. What is its matching small side?",a:["5","6","7","8"],c:1,e:"The small-to-large ratio is 8/20 = 2/5. So x/15 = 2/5 and x = 6."},
+{q:"The corresponding sides of two triangles are proportional, but no angle information is given. Which test can prove similarity if all three side pairs match proportionally?",a:["AA","SSS","SAS","AAS"],c:1,e:"SSS similarity uses all three pairs of proportional sides."},
+{q:"A triangle has side lengths 5, 7, and 9. A similar triangle has corresponding shortest side 10. What is its middle side?",a:["12","14","16","18"],c:1,e:"The scale factor is 10 ÷ 5 = 2. The middle side is 7 × 2 = 14."}
 ],
 mixed:[
 {q:"Simplify 24:36.",a:["2:3","3:4","4:5","6:7"],c:0,e:"Divide both terms by 12 to get 2:3."},
-{q:"Solve: 7/9 = x/27.",a:["18","21","24","27"],c:1,e:"7 × 27 = 9x, so 189 ÷ 9 = 21."},
+{q:"Solve: 7/9 = x/27.",a:["18","21","24","27"],c:1,e:"7 × 27 = 9x, so x = 21."},
 {q:"What does it mean for two triangles to be similar?",a:["Same size and shape","Same shape; corresponding sides proportional","All sides equal","Same perimeter"],c:1,e:"Similar triangles have congruent corresponding angles and proportional corresponding sides."},
-{q:"If the scale factor is 0.25, what happens to the figure?",a:["It becomes four times larger","It becomes half as large","It becomes one-fourth as large","It stays the same"],c:2,e:"A scale factor of 0.25 means each length is one-fourth of the original."},
-{q:"Two pairs of corresponding sides are proportional and the included angles are congruent. Which rule applies?",a:["AA","SSS","SAS","SSA"],c:2,e:"That is the definition of SAS similarity."},
+{q:"If the scale factor is 0.25, what happens to the figure's side lengths?",a:["They become four times larger","They become half as long","They become one-fourth as long","They stay the same"],c:2,e:"A scale factor of 0.25 means each length is one-fourth of the original."},
+{q:"Two pairs of corresponding sides are proportional and the included angles are congruent. Which rule applies?",a:["AA","SSS","SAS","SSA"],c:2,e:"That is SAS similarity."},
 {q:"A small triangle has a side of 9. Its matching side in a larger triangle is 18. A second small side is 7. Find its matching large side.",a:["12","14","16","21"],c:1,e:"The scale factor is 18 ÷ 9 = 2. Then 7 × 2 = 14."},
 {q:"If AD/DB = 3/4 and AE/EC = x/8, find x.",a:["4","5","6","8"],c:2,e:"Set 3/4 = x/8. Cross multiply: 4x = 24, so x = 6."},
-{q:"Which statement is always true for similar triangles?",a:["Their corresponding angles are congruent","Their corresponding sides are congruent","Their areas are equal","Their perimeters are equal"],c:0,e:"Similar triangles always have congruent corresponding angles; their side lengths can differ."}
+{q:"Which statement is always true for similar triangles?",a:["Corresponding angles are congruent","Corresponding sides are congruent","Areas are equal","Perimeters are equal"],c:0,e:"Corresponding angles are congruent; side lengths can differ."},
+{q:"A photograph is 4 inches wide and 6 inches tall. If enlarged proportionally to 10 inches wide, how tall will it be?",a:["12 inches","14 inches","15 inches","16 inches"],c:2,e:"The scale factor is 10 ÷ 4 = 2.5. Then 6 × 2.5 = 15."},
+{q:"Solve: 9/12 = x/20.",a:["12","15","16","18"],c:1,e:"9 × 20 = 12x, so x = 15."},
+{q:"Which ratio is equivalent to 5:8?",a:["10:12","15:24","20:30","25:32"],c:1,e:"Multiply both terms by 3 to get 15:24."},
+{q:"If a triangle's angles are 35° and 85°, what is the third angle?",a:["50°","60°","70°","80°"],c:1,e:"180° − 35° − 85° = 60°."},
+{q:"A 2-foot model represents a 14-foot object. What is the scale factor from model to actual object?",a:["5","6","7","8"],c:2,e:"14 ÷ 2 = 7."},
+{q:"Triangles ABC and DEF are similar. If angle A is 42°, what is angle D?",a:["38°","42°","48°","138°"],c:1,e:"Corresponding angles in similar triangles are congruent."},
+{q:"A line parallel to a triangle's base creates a smaller triangle at the top. The small triangle's side is 5 and the corresponding full side is 15. What is the scale factor from small to full?",a:["2","3","5","10"],c:1,e:"15 ÷ 5 = 3."},
+{q:"A triangle's sides are 6, 8, and 10. A similar triangle has scale factor 1.5. What is its perimeter?",a:["24","30","36","40"],c:2,e:"Original perimeter = 24. Multiply by 1.5 to get 36."},
+{q:"Solve: 3/x = 9/24.",a:["6","8","9","12"],c:1,e:"9x = 72, so x = 8."},
+{q:"A map scale is 1:50,000. What does this mean?",a:["1 unit on the map represents 50,000 of the same units in reality","50,000 units on the map equal 1 in reality","The map is 50,000 times larger","The map has 50,000 inches"],c:0,e:"A scale ratio compares map distance to real distance using the same units."},
+{q:"Two triangles have side lengths 3, 5, 7 and 6, 10, 14. Which conclusion is correct?",a:["They are similar by SSS","They are congruent","They are not similar","They are similar by AA only"],c:0,e:"Each side in the second triangle is twice the corresponding side in the first."},
+{q:"If a triangle is reduced with a scale factor of 2/3, a side originally 18 cm becomes…",a:["9 cm","10 cm","12 cm","15 cm"],c:2,e:"18 × 2/3 = 12 cm."}
 ]};
+
 function buildQuiz(id,key){const root=document.getElementById(id),qs=sets[key];let answers={};let submitted=false;
 function render(){let done=Object.keys(answers).length;root.innerHTML='<div class="progress"><span style="width:'+done/qs.length*100+'%"></span></div>'+qs.map((q,i)=>'<article class="question"><p>'+(i+1)+'. '+q.q+'</p><div class="choices">'+q.a.map((a,j)=>'<button class="choice '+(answers[i]===j?'selected':'')+(submitted&&j===q.c?' correct':'')+(submitted&&answers[i]===j&&j!==q.c?' wrong':'')+'" data-i="'+i+'" data-j="'+j+'" '+(submitted?'disabled':'')+'>'+String.fromCharCode(65+j)+'. '+a+'</button>').join('')+'</div>'+(submitted?'<div class="feedback '+(answers[i]===q.c?'good':'bad')+'"><b>'+(answers[i]===q.c?'Correct!':'Not quite. Correct answer: '+String.fromCharCode(65+q.c)+'. '+q.a[q.c])+'</b><br>'+q.e+'</div>':'')+'</article>').join('')+'<div class="quiz-actions">'+(submitted?'<span class="score">Score: '+qs.filter((q,i)=>answers[i]===q.c).length+'/'+qs.length+'</span><button class="btn primary" id="retry">Try Again</button>':'<button class="btn primary" id="submit" '+(done!==qs.length?'disabled':'')+'>Check Answers ('+done+'/'+qs.length+')</button><button class="btn secondary" id="clear">Clear</button>')+'</div>';
 root.querySelectorAll('.choice').forEach(b=>b.addEventListener('click',()=>{answers[+b.dataset.i]=+b.dataset.j;render()}));
